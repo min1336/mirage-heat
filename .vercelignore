@@ -1,0 +1,9 @@
+node_modules
+src
+tests
+tools
+screenshots
+proof
+*.md
+tsconfig.json
+.env

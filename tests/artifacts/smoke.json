@@ -1,0 +1,79 @@
+{
+  "ok": true,
+  "consoleErrors": [],
+  "pageErrors": [],
+  "canvas": {
+    "w": 1440,
+    "h": 900,
+    "cssW": 1440,
+    "cssH": 900
+  },
+  "snapshot0": {
+    "t": 0,
+    "state": "playing",
+    "mode": "run",
+    "player": {
+      "x": 2262,
+      "y": 2240,
+      "heading": 0,
+      "speed": 0,
+      "health": 100,
+      "wrecked": false,
+      "drifting": false,
+      "nitro": 0.55
+    },
+    "heat": 0,
+    "cops": 0,
+    "cash": 0,
+    "score": 0,
+    "combo": 1,
+    "mission": {
+      "index": 0,
+      "kind": "reach",
+      "phase": "goto",
+      "timeLeft": 46,
+      "target": {
+        "x": 3701.951129719615,
+        "y": 2866
+      }
+    },
+    "rain": 0,
+    "pressure": 0.4,
+    "traffic": 96,
+    "result": null
+  },
+  "snapshot1": {
+    "t": 1.9999999999999978,
+    "state": "playing",
+    "mode": "run",
+    "player": {
+      "x": 2474.0968056900774,
+      "y": 2275.8519646367386,
+      "heading": 0.3395447716493306,
+      "speed": 192.83189537719636,
+      "health": 100,
+      "wrecked": false,
+      "drifting": false,
+      "nitro": 0.6200000000000057
+    },
+    "heat": 0,
+    "cops": 0,
+    "cash": 0,
+    "score": 0,
+    "combo": 1,
+    "mission": {
+      "index": 0,
+      "kind": "reach",
+      "phase": "goto",
+      "timeLeft": 44.000000000000114,
+      "target": {
+        "x": 3701.951129719615,
+        "y": 2866
+      }
+    },
+    "rain": 0,
+    "pressure": 0.4299861325109425,
+    "traffic": 96,
+    "result": null
+  }
+}

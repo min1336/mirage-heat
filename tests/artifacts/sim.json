@@ -1,0 +1,118 @@
+{
+  "seeds": [
+    {
+      "seed": 777,
+      "completed": 3,
+      "state": "failed",
+      "cash": 9950,
+      "score": 2225,
+      "distance": 37838,
+      "mission": "checkpoints",
+      "events": [
+        {
+          "mission": 1,
+          "at": 20,
+          "hp": 100
+        },
+        {
+          "mission": 2,
+          "at": 20,
+          "hp": 100
+        },
+        {
+          "mission": 3,
+          "at": 95,
+          "hp": 100
+        },
+        {
+          "mission": 4,
+          "at": 174,
+          "hp": 100
+        },
+        {
+          "end": "failed",
+          "reason": "OUT OF TIME",
+          "at": 255,
+          "missions": 3
+        }
+      ]
+    },
+    {
+      "seed": 2024,
+      "completed": 1,
+      "state": "failed",
+      "cash": 1650,
+      "score": 1051,
+      "distance": 14461,
+      "mission": "courier",
+      "events": [
+        {
+          "mission": 1,
+          "at": 16,
+          "hp": 100
+        },
+        {
+          "mission": 2,
+          "at": 16,
+          "hp": 100
+        },
+        {
+          "end": "failed",
+          "reason": "OUT OF TIME",
+          "at": 98,
+          "missions": 1
+        }
+      ]
+    },
+    {
+      "seed": 31337,
+      "completed": 4,
+      "state": "won",
+      "cash": 19400,
+      "score": 2042,
+      "distance": 35903,
+      "mission": "checkpoints",
+      "events": [
+        {
+          "mission": 1,
+          "at": 23,
+          "hp": 100
+        },
+        {
+          "mission": 2,
+          "at": 23,
+          "hp": 100
+        },
+        {
+          "mission": 3,
+          "at": 88,
+          "hp": 100
+        },
+        {
+          "mission": 4,
+          "at": 182,
+          "hp": 74
+        },
+        {
+          "end": "won",
+          "reason": "RUN COMPLETE",
+          "at": 238,
+          "missions": 4
+        }
+      ]
+    }
+  ],
+  "ok": true,
+  "determinism": {
+    "x": 2175.7994453336664,
+    "y": 2359.969404838532,
+    "heat": 2,
+    "traffic": 95
+  },
+  "perf": {
+    "frames": 3000,
+    "ms": 226,
+    "cityBuildings": 163,
+    "traffic": 96
+  }
+}

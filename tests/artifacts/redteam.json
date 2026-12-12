@@ -1,0 +1,92 @@
+{
+  "checks": [
+    {
+      "name": "fuzz 12k frames: no NaN, no escape from the map",
+      "pass": true,
+      "detail": "{\"bad\":0,\"traffic\":96,\"state\":\"failed\",\"pos\":{\"x\":2590.7979818194394,\"y\":2240.43486138502,\"heading\":0.002640466895686897,\"speed\":10.057065875986131,\"health\":100,\"wrecked\":false,\"drifting\":false,\"nitro\":1}}"
+    },
+    {
+      "name": "fuzz: traffic stays bounded",
+      "pass": true,
+      "detail": "traffic=96"
+    },
+    {
+      "name": "8 simulated minutes run without stalling",
+      "pass": true,
+      "detail": "2907 ms"
+    },
+    {
+      "name": "long session: still finite",
+      "pass": true,
+      "detail": "{\"x\":2710.7593188485457,\"y\":2648.5838518482838,\"heading\":3.1308841029026877,\"speed\":1.6459326611030176,\"health\":87.70346543035518,\"wrecked\":false,\"drifting\":false,\"nitro\":1}"
+    },
+    {
+      "name": "12 rapid restarts keep a playable world",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "corrupted localStorage recovers to defaults",
+      "pass": true,
+      "detail": "BEST — · NO RUNS YET"
+    },
+    {
+      "name": "viewport 390x844 renders",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "viewport 768x1024 renders",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "viewport 1280x720 renders",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "viewport 1920x1080 renders",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "viewport 2560x1080 renders",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "pause freezes the simulation clock",
+      "pass": true,
+      "detail": "0 -> 0"
+    },
+    {
+      "name": "empty BYOK response is ignored",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "wrecking ends the run and shows the result screen",
+      "pass": true,
+      "detail": "{\"state\":\"failed\",\"screen\":\"playing\"}"
+    },
+    {
+      "name": "retry starts a fresh run",
+      "pass": true,
+      "detail": "playing"
+    },
+    {
+      "name": "no console errors across the whole suite",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no uncaught page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "ok": true
+}

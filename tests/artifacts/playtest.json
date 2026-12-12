@@ -1,0 +1,57 @@
+{
+  "steps": [
+    {
+      "name": "start",
+      "hudVisible": true,
+      "screen": "playing"
+    },
+    {
+      "name": "accelerate",
+      "speedBefore": 0,
+      "speedAfter": 225,
+      "moved": "321.6"
+    },
+    {
+      "name": "steer",
+      "headingDelta": "2.770"
+    },
+    {
+      "name": "drift",
+      "drifting": false,
+      "speed": 103,
+      "combo": 1.3336666666666668,
+      "observedDuringSlide": true,
+      "peakCombo": 1.34,
+      "peakLateral": 125
+    },
+    {
+      "name": "pause",
+      "pausedVisible": true,
+      "resumed": "playing"
+    },
+    {
+      "name": "radio",
+      "station0": "NEON FM 98.6",
+      "station1": "CALLE 8 RADIO",
+      "changed": true
+    },
+    {
+      "name": "fps",
+      "frames": 170,
+      "fps": 57,
+      "renderMs": 11.53
+    },
+    {
+      "name": "canvas",
+      "distinctColours": 135
+    },
+    {
+      "name": "mobile",
+      "touchOn": true,
+      "errors": []
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "ok": true
+}

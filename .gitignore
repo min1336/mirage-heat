@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+*.log
+.vercel
+.DS_Store
+tests/artifacts/*.png
+
+# media: the submission video is uploaded to the form, not committed (GitHub size limit)
+proof/demo/*.mp4
+proof/demo/*.webm
+proof/video-build/
+
+# internal Korean runbook (contains the entrant's email + local paths): keep local, never publish
+RUNBOOK.ko.md

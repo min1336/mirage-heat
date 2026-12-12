@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>MIRAGE HEAT — submission deck</title>
+<style>
+  @page { size: 297mm 167mm; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #05070c; color: #eaf3ff;
+    font-family: "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif; }
+  .slide { position: relative; width: 297mm; height: 167mm; overflow: hidden; page-break-after: always; background: #05070c; }
+  .slide:last-child { page-break-after: auto; }
+  .pad { position: absolute; inset: 0; padding: 16mm 18mm; }
+  .eyebrow { font-family: "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; font-size: 8.5pt;
+    letter-spacing: .32em; color: #22d3ee; text-transform: uppercase; }
+  h1 { font-size: 54pt; line-height: .86; margin: 6mm 0 0; font-weight: 800; letter-spacing: -.02em; }
+  h1 .b { color: #f472b6; }
+  h2 { font-size: 30pt; line-height: 1; margin: 4mm 0 4mm; font-weight: 800; letter-spacing: -.01em; }
+  h3 { font-size: 13pt; margin: 0 0 2mm; font-weight: 700; letter-spacing: .01em; }
+  p { font-size: 10.5pt; line-height: 1.5; color: #c3d3e6; margin: 0 0 3mm; }
+  .dim { color: #8fa5bf; }
+  .mono { font-family: "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+  .rule { height: 1px; background: rgba(120,190,255,.2); margin: 6mm 0; }
+  .cols { display: flex; gap: 8mm; }
+  .col { flex: 1; }
+  .cover { position: absolute; inset: 0; background: url(../assets/cover.png) center/cover; }
+  .cover .scrim { position: absolute; inset: 0;
+    background: linear-gradient(100deg, rgba(3,5,10,.95) 0%, rgba(3,5,10,.9) 38%, rgba(3,5,10,.35) 68%, rgba(3,5,10,.1) 100%); }
+  .cover .pad { display: flex; flex-direction: column; justify-content: center; }
+  .kicker { font-size: 12pt; color: #cfe0f5; max-width: 120mm; margin-top: 6mm; line-height: 1.45; }
+  .url { position: absolute; left: 18mm; bottom: 14mm; font-family: "SF Mono", Menlo, monospace; font-size: 9pt; color: #7dd3fc; letter-spacing: .04em; }
+  .shot { border-radius: 3mm; overflow: hidden; border: 1px solid rgba(120,190,255,.22); }
+  .shot img { display: block; width: 100%; }
+  .cap { font-family: "SF Mono", Menlo, monospace; font-size: 7pt; letter-spacing: .12em; color: #7f95ad; margin-top: 1.6mm; text-transform: uppercase; }
+  .shots { width: 72mm; flex: none; }
+  .shots .shot + .cap { margin-bottom: 3mm; }
+  .shots-wide { width: 122mm; flex: none; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+  .stat { border: 1px solid rgba(120,190,255,.18); border-radius: 3mm; padding: 4mm 5mm; background: rgba(10,16,26,.75); }
+  .stat b { display: block; font-family: "SF Mono", Menlo, monospace; font-size: 20pt; color: #67e8f9; }
+  .stat span { font-family: "SF Mono", Menlo, monospace; font-size: 7.5pt; letter-spacing: .18em; color: #8fa5bf; text-transform: uppercase; }
+  table { width: 100%; border-collapse: collapse; font-size: 8.6pt; }
+  th, td { text-align: left; padding: 2.2mm 2mm; border-bottom: 1px solid rgba(255,255,255,.09); vertical-align: top; }
+  th { font-family: "SF Mono", Menlo, monospace; font-size: 7pt; letter-spacing: .16em; color: #8fa5bf; text-transform: uppercase; }
+  td.k { color: #67e8f9; font-family: "SF Mono", Menlo, monospace; font-size: 8pt; white-space: nowrap; }
+  .pill { display: inline-block; font-family: "SF Mono", Menlo, monospace; font-size: 7.5pt; letter-spacing: .1em;
+    border: 1px solid rgba(34,211,238,.45); color: #7dd3fc; border-radius: 99px; padding: 1mm 3mm; margin: 0 1.5mm 1.5mm 0; }
+  .tree { font-family: "SF Mono", Menlo, monospace; font-size: 8pt; line-height: 1.65; color: #b9cbe0; white-space: pre; }
+  .foot { position: absolute; right: 18mm; bottom: 10mm; font-family: "SF Mono", Menlo, monospace; font-size: 7pt; letter-spacing: .18em; color: #4d6076; }
+  .num { position: absolute; right: 18mm; top: 12mm; font-family: "SF Mono", Menlo, monospace; font-size: 8pt; letter-spacing: .2em; color: #4d6076; }
+  .quote { font-size: 13pt; line-height: 1.45; color: #e6f0ff; border-left: 2px solid #f472b6; padding-left: 6mm; margin: 6mm 0; }
+  /* bottom evidence band: fills the lower third with the one fact worth reading */
+  .band { position: absolute; left: 18mm; right: 18mm; bottom: 12mm; display: flex; gap: 0;
+    border-top: 1px solid rgba(120,190,255,.2); padding-top: 3mm; }
+  .band > div { flex: 1; padding-right: 6mm; }
+  .band b { display: block; font-family: "SF Mono", Menlo, Consolas, monospace; font-size: 11pt; color: #67e8f9; letter-spacing: .01em; }
+  .band span { display: block; margin-top: 1mm; font-family: "SF Mono", Menlo, Consolas, monospace; font-size: 6.8pt;
+    letter-spacing: .16em; color: #8fa5bf; text-transform: uppercase; }
+</style>
+</head>
+<body>
+
+<section class="slide">
+  <div class="cover"><div class="scrim"></div></div>
+  <div class="pad">
+    <div class="eyebrow">Starfield Labs · Ultimate AI Game Hackathon</div>
+    <h1>MIRAGE<br /><span class="b">HEAT</span></h1>
+    <div class="kicker">A neon-noir open-city driving game where an AI director reads how you drive
+      and decides how hard the night gets. Four jobs. One car. No second takes.</div>
+    <div style="margin-top:8mm">
+      <span class="pill">PLAY FREE IN THE BROWSER</span>
+      <span class="pill">NO API KEY</span>
+      <span class="pill">NO INSTALL</span>
+      <span class="pill">SOLO BUILD</span>
+    </div>
+  </div>
+  <div class="url">starfield-ultimate-game.vercel.app</div>
+</section>
+
+<section class="slide">
+  <div class="num">01 / THE IDEA</div>
+  <div class="pad">
+    <h2>The best GTA moments are<br />the ones that go wrong.</h2>
+    <div class="cols" style="margin-top:6mm">
+      <div class="col" style="flex:1.05">
+        <p>You miss the turn. The job is on fire. Every unit in the city is behind you and a radio DJ
+          will not shut up about it. That is the feeling this game is built around — not the scripted
+          mission, but the ninety seconds after it falls apart.</p>
+        <div class="quote">“What if the game watched you the way a good game master does — and turned the
+          pressure up exactly when you could take it?”</div>
+        <p class="dim">MIRAGE HEAT answers that with a drama manager: an AI director with two competing
+          goals, pressure and breathing, reading live telemetry every frame.</p>
+      </div>
+      <div class="col" style="flex:none;width:110mm">
+        <div class="shot"><img src="../screenshots/03-drive.png" /></div>
+        <div class="cap">night run · job one · lakeview avenue</div>
+      </div>
+    </div>
+  </div>
+  <div class="band">
+    <div><b>4 jobs · 1 night</b><span>pick-up → courier → chase → three drops</span></div>
+    <div><b>4–7 minutes a run</b><span>short enough for one more</span></div>
+    <div><b>D → S ranks</b><span>the Wraith X only at A or S</span></div>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="num">02 / THE GAME</div>
+  <div class="pad">
+    <h2>One night. Four jobs. A city that keeps score.</h2>
+    <div class="cols">
+      <div class="col">
+        <h3>THE LOOP</h3>
+        <p>Pick-up → courier with a hot package → a 50-second chase you have to survive → three drops
+          and a getaway. Cash and score carry; the clock and the hull do not.</p>
+        <h3 style="margin-top:4mm">THE DRIVE</h3>
+        <p>Arcade bicycle model with lateral grip, handbrake slip and nitro. 0–100 in 3.6 s, top speed
+          140 km/h in the starter car, 167 in the Wraith. Drifts and near-misses build a ×6 multiplier.</p>
+        <h3 style="margin-top:4mm">THE HEAT</h3>
+        <p>0–5 stars: interceptors, roadblocks, a chopper at four. Break line of sight and they drive to
+          where they last saw you — that is how you escape.</p>
+      </div>
+      <div class="shots">
+        <div class="shot"><img src="../screenshots/05-chase.png" /></div>
+        <div class="cap">4 stars · roadblock ahead · docks</div>
+        <div class="shot"><img src="../screenshots/04-drift.png" /></div>
+        <div class="cap">handbrake · multiplier ×1.3</div>
+      </div>
+    </div>
+  </div>
+  <div class="band">
+    <div><b>0–5★</b><span>interceptors · roadblocks · chopper</span></div>
+    <div><b>line of sight</b><span>break it and they hunt your last position</span></div>
+    <div><b>×6 multiplier</b><span>drifts and near-misses, no pickups</span></div>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="num">03 / THE AI</div>
+  <div class="pad">
+    <h2>Three AIs, none of them a paywall.</h2>
+    <div class="cols">
+      <div class="col" style="flex:1.12">
+        <h3>1 · THE DIRECTOR — A DRAMA MANAGER</h3>
+        <p>Reads wanted level, speed, drift, hull, crash rate over the last minute, the mission clock and
+          how well the player is doing. Turns seven dials every frame: police budget, traffic density,
+          rain, aggression, radio timing, helicopter, pressure/tension.</p>
+        <p class="dim">Pressure keeps the night busy; breathing stops the pressure becoming a wall.
+          Crash five times in a minute and it backs off. Drive clean and it leans in.</p>
+        <h3 style="margin-top:3mm">2 · THE PERSONA ENGINE</h3>
+        <p>A seeded generative dialogue system: four speakers, lines assembled from setups, live telemetry
+          and kickers, a mood that moves with your driving, memory of the last twelve lines. Thousands of
+          variants, zero network.</p>
+        <h3 style="margin-top:3mm">3 · AI DRIVERS</h3>
+        <p>Lane-graph traffic that yields; police with predictive interception, three-ray obstacle probes,
+          stuck recovery and line-of-sight pursuit.</p>
+        <p style="margin-top:3mm"><b>Optional BYOK radio:</b> plug in any OpenAI-compatible endpoint and the
+          radio hands it the same live brief. It fails closed to the local engine — the game is identical
+          without a key, because judges must play free.</p>
+      </div>
+      <div class="shots">
+        <div class="shot"><img src="../screenshots/06-director.png" /></div>
+        <div class="cap">f3 · live director telemetry</div>
+        <div class="shot"><img src="../screenshots/07-result.png" /></div>
+        <div class="cap">rank · cash · unlock</div>
+      </div>
+    </div>
+  </div>
+  <div class="band">
+    <div><b>F3</b><span>the director's seven dials, live</span></div>
+    <div><b>7 dials · every frame</b><span>pressure against breathing</span></div>
+    <div><b>0 network calls</b><span>offline engine, BYOK optional</span></div>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="num">04 / ENGINEERING</div>
+  <div class="pad">
+    <h2>Built to survive a judging session.</h2>
+    <div class="grid2" style="grid-template-columns: repeat(4, 1fr); margin-top:2mm">
+      <div class="stat"><b>12.9 ms</b><span>frame · software rendering</span></div>
+      <div class="stat"><b>0.08 ms</b><span>simulation frame</span></div>
+      <div class="stat"><b>20</b><span>unit tests</span></div>
+      <div class="stat"><b>5 suites</b><span>3 drive a real browser</span></div>
+    </div>
+    <div class="cols" style="margin-top:5mm">
+      <div class="col">
+        <h3>WHAT WAS FIXED IN THE RED TEAM</h3>
+        <table>
+          <tr><td class="k">CRITICAL</td><td>Frame rate 21 fps → 78 fps: cached sprites, batched windows, ¼-res bloom.</td></tr>
+          <tr><td class="k">CRITICAL</td><td>Cops could spawn inside buildings — snapped to intersections.</td></tr>
+          <tr><td class="k">HIGH</td><td>Unfair pile-up deaths — 0.55 s mercy window, units back off after contact.</td></tr>
+          <tr><td class="k">HIGH</td><td>Escape was impossible — line-of-sight pursuit + last known position.</td></tr>
+          <tr><td class="k">HIGH</td><td>Physics scale lied — 0–100 in 0.9 s → 3.6 s, real top speed everywhere.</td></tr>
+        </table>
+      </div>
+      <div class="col">
+        <h3>WHAT THE SUITES PROVE</h3>
+        <table>
+          <tr><td class="k">FUZZ</td><td>12 000 frames of garbage input — no NaN, never leaves the map.</td></tr>
+          <tr><td class="k">REPLAY</td><td>Same seed + inputs → identical position, heat, score, traffic.</td></tr>
+          <tr><td class="k">BOT</td><td>A road-following bot finishes jobs on every tested seed.</td></tr>
+          <tr><td class="k">REAL INPUT</td><td>0→225 km/h, steering, handbrake drift, pause, radio, touch.</td></tr>
+          <tr><td class="k">DEVICES</td><td>390 px phone → 2560 px ultrawide; corrupted save recovers.</td></tr>
+        </table>
+      </div>
+    </div>
+    <div class="cols" style="margin-top:5mm">
+      <div class="col">
+        <h3 class="mono" style="font-size:8pt;letter-spacing:.16em;color:#8fa5bf">WHAT WE DID NOT FIX — AND SAY SO</h3>
+        <p style="font-size:9pt">BYOK radio has never been called against a live vendor (mock + all failure paths only). No gamepad hardware test. Traffic does not yield at junctions. Balance is tuned against a bot, not humans — which is why the director backs off when you are losing.</p>
+      </div>
+      <div class="col">
+        <h3 class="mono" style="font-size:8pt;letter-spacing:.16em;color:#8fa5bf">IF WE HAD ANOTHER WEEK</h3>
+        <p style="font-size:9pt">Intersection yielding, a human balance pass on jobs three and four, a shared leaderboard, and one more pass on the audio mix. All of it is in <code>REVIEW-redteam.md</code> §3, with the reason each was left.</p>
+      </div>
+    </div>
+  </div>
+  <div class="band">
+    <div><b>12.9 ms</b><span>1440×900, headless chromium, no GPU</span></div>
+    <div><b>96 cars · 200+ peds</b><span>160 buildings, one seeded city</span></div>
+    <div><b>20 defects found</b><span>reproduced, fixed, re-tested — REVIEW-redteam.md</span></div>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="num">05 / SCORECARD</div>
+  <div class="pad">
+    <h2>Score it on your four axes.</h2>
+    <table style="margin-top:1mm">
+      <tr><th style="width:34mm">Axis</th><th style="width:88mm">Press this</th><th>What it proves</th></tr>
+      <tr>
+        <td class="k">GAMEPLAY</td>
+        <td>START NIGHT RUN. Job one is a 46-second pick-up at least 900 units out. Drift the next corner, get to 3★, then break line of sight. Now crash five times in a minute.</td>
+        <td>A 4-job night with a real failure state, D→S ranks and three cars; the director eases off when you are clearly losing. Runs of 4–7 minutes.</td>
+      </tr>
+      <tr>
+        <td class="k">USE OF AI</td>
+        <td>Drive with <b>F3</b> open. Then listen to the radio after a crash you caused.</td>
+        <td>Seven dials driven by live telemetry with two goals fighting each other (<code>src/game/director.ts</code>); every line assembled from your street, speed and cash (<code>src/ai/dialogue.ts</code>); AI drivers with predictive pursuit; BYOK radio optional and fails closed.</td>
+      </tr>
+      <tr>
+        <td class="k">TECHNICAL<br />EXECUTION</td>
+        <td>Play it on a phone. Then run <code>node tests/redteam.mjs</code>.</td>
+        <td>12.9 ms/frame with no GPU; 96 traffic cars, 200+ pedestrians, 160 buildings; 12 000 frames of fuzzed input, five viewports, corrupt saves, rapid restarts, pause semantics — all green.</td>
+      </tr>
+      <tr>
+        <td class="k">ARCHITECTURE<br />AND CODE</td>
+        <td>Open <code>src/</code>, then <code>dist/sim.mjs</code> next to <code>tests/unit.mjs</code>.</td>
+        <td>DOM-free deterministic simulation, fixed 1/60 s step, one seeded RNG; the browser and the tests import the same bundle, so “tested” and “shipped” cannot drift apart. <code>REVIEW-redteam.md</code> documents the 20 defects that pass found and fixed.</td>
+      </tr>
+    </table>
+    <div class="cols" style="margin-top:6mm; gap:6mm">
+      <div class="col" style="flex:1"><h3 class="mono" style="font-size:8pt;letter-spacing:.16em;color:#8fa5bf">1 · 30 SECONDS</h3>
+        <p style="font-size:9pt">Press START NIGHT RUN. Job one; job two puts a hot package in the boot.</p></div>
+      <div class="col" style="flex:1"><h3 class="mono" style="font-size:8pt;letter-spacing:.16em;color:#8fa5bf">2 · 30 SECONDS</h3>
+        <p style="font-size:9pt">Press <b>F3</b>, then crash on purpose. The pressure dial drops and the radio stops pushing. That is the director.</p></div>
+      <div class="col" style="flex:1"><h3 class="mono" style="font-size:8pt;letter-spacing:.16em;color:#8fa5bf">3 · 1 MINUTE</h3>
+        <p style="font-size:9pt">Settings → paste a wrong key into BYOK radio. The radio falls back to the offline engine mid-line.</p></div>
+      <div class="col" style="flex:1"><h3 class="mono" style="font-size:8pt;letter-spacing:.16em;color:#8fa5bf">4 · 2 MINUTES</h3>
+        <p style="font-size:9pt"><code>npm test</code> then <code>node tests/redteam.mjs</code>. Raw output lands in <code>tests/artifacts/</code>.</p></div>
+    </div>
+  </div>
+  <div class="band">
+    <div><b>npm test</b><span>unit + bot + determinism</span></div>
+    <div><b>node tests/redteam.mjs</b><span>fuzz · viewports · saves · restarts</span></div>
+    <div><b>tests/artifacts/*.json</b><span>raw output of every run above</span></div>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="num">06 / ARCHITECTURE</div>
+  <div class="pad">
+    <h2>A deterministic core, a thin shell.</h2>
+    <div class="cols" style="margin-top:1mm">
+      <div class="col" style="flex:1.15">
+        <table class="mono" style="font-size:8.2pt">
+          <tr><td class="k">src/main.ts</td><td>app shell · input · screens · HUD · test API</td></tr>
+          <tr><td class="k">src/sim.ts</td><td>public surface — bundled as dist/sim.mjs</td></tr>
+          <tr><td class="k">src/core/</td><td>rng · math — DOM-free</td></tr>
+          <tr><td class="k">src/world/</td><td>city · collision · traffic</td></tr>
+          <tr><td class="k">src/game/</td><td>vehicle · police · missions · director · world</td></tr>
+          <tr><td class="k">src/ai/</td><td>dialogue (offline) · llm (BYOK, optional)</td></tr>
+          <tr><td class="k">src/render/</td><td>renderer · sprites · minimap</td></tr>
+          <tr><td class="k">src/audio/</td><td>generative stations · engine · sirens · TTS</td></tr>
+        </table>
+        <p class="dim" style="margin-top:4mm;font-size:9.5pt">The simulation has no DOM. Tests import the same
+          ES module the browser runs, so “tested” and “shipped” cannot drift apart. One seeded RNG drives
+          city, traffic, mission targets and dialogue; the loop is a fixed 1/60 s accumulator.</p>
+        <div class="cols" style="margin-top:3mm;gap:5mm">
+          <div class="col"><h3 class="mono" style="font-size:7.5pt;letter-spacing:.16em;color:#8fa5bf">SAME BUNDLE</h3>
+            <p style="font-size:8.6pt">The browser loads <code>dist/game.js</code>; the tests import <code>dist/sim.mjs</code>. Both are built from the same <code>src/sim.ts</code> surface.</p></div>
+          <div class="col"><h3 class="mono" style="font-size:7.5pt;letter-spacing:.16em;color:#8fa5bf">FIXED STEP</h3>
+            <p style="font-size:8.6pt">1/60 s accumulator: pause the rAF loop and step the world exactly, which is how a replay is asserted.</p></div>
+          <div class="col"><h3 class="mono" style="font-size:7.5pt;letter-spacing:.16em;color:#8fa5bf">ONE RNG</h3>
+            <p style="font-size:8.6pt">City, traffic, pedestrians, mission targets and every dialogue line come from one seeded stream.</p></div>
+        </div>
+      </div>
+      <div class="col">
+        <h3>WHY IT MATTERS</h3>
+        <p>Every claim in this deck is reproducible: pause the loop, step the world, assert the state.
+          The bot that plays the game is the same code in the tests and in the demo footage.</p>
+        <h3 style="margin-top:3mm">NO ASSETS, NO LICENCE RISK</h3>
+        <p>Cars, buildings, palms, weather, UI art: drawn by code. Music and every sound: synthesised at
+          runtime. The only generated file is the cover art, used outside the game. Nothing from GTA,
+          Rockstar or any other game is used.</p>
+        <div style="margin-top:3mm">
+          <span class="pill">TypeScript</span><span class="pill">Canvas 2D</span><span class="pill">Web Audio</span>
+          <span class="pill">Playwright</span><span class="pill">Vercel</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="band">
+    <div><b>0 runtime dependencies</b><span>no engine, no asset files</span></div>
+    <div><b>1 bundle, 2 consumers</b><span>browser and tests share dist/sim.mjs</span></div>
+    <div><b>MIT</b><span>code · original art and audio</span></div>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="num">07 / DISCLOSURE</div>
+  <div class="pad">
+    <h2>How AI was used, precisely.</h2>
+    <table style="margin-top:2mm">
+      <tr><th>Tool / model</th><th>What it did</th></tr>
+      <tr><td class="k">Claude (Anthropic)</td><td>Coding agent: wrote the TypeScript codebase, the test suites, the red-team pass and the documentation; ran headless browser play-tests and iterated on what it found. Design decisions made in conversation with the same agent.</td></tr>
+      <tr><td class="k">Image model<br />(build env `images`)</td><td>Generated the key art on the cover and the social preview. Not used inside the game.</td></tr>
+      <tr><td class="k">Music model<br />(build env)</td><td>Generated the soundtrack of the submission video only. Not used inside the game — every in-game note is synthesised by code.</td></tr>
+      <tr><td class="k">Web Audio API</td><td>Not AI: three generative radio stations, engine, tyres, sirens and impacts, all synthesised in code.</td></tr>
+      <tr><td class="k">Canvas 2D</td><td>Not AI: every pixel in the game is drawn procedurally.</td></tr>
+      <tr><td class="k">Playwright + Chromium</td><td>Real-input play-tests, fuzzing, viewport matrix, frame benchmarks.</td></tr>
+    </table>
+    <p class="dim" style="margin-top:4mm;font-size:9pt">All code, art, audio, names and text in the game are original and made for this event.</p>
+    <div class="grid2" style="grid-template-columns: 1fr 1fr; margin-top:3mm">
+      <div class="stat"><b>PLAY</b><span>starfield-ultimate-game.vercel.app</span></div>
+      <div class="stat"><b>SOURCE</b><span>github.com/min1336/mirage-heat · MIT</span></div>
+    </div>
+  </div>
+  <div class="foot">MIRAGE HEAT · SUBMISSION DECK</div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "name": "mirage-heat",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "MIRAGE HEAT — a neon-noir open-city driving game with an AI director. Built for the Starfield Labs Ultimate AI Game Hackathon.",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node tests/unit.mjs && node tests/sim.mjs",
+    "test:browser": "node tests/smoke.mjs && node tests/playtest.mjs && node tests/redteam.mjs",
+    "deck": "node tools/make-deck.mjs",
+    "serve": "node tools/serve.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright": "1.66.0",
+    "typescript": "5.9.3"
+  },
+  "license": "MIT"
+}

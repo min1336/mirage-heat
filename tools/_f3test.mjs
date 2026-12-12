@@ -1,0 +1,15 @@
+import { chromium } from 'playwright';
+import path from 'node:path';
+const ROOT = process.cwd();
+const b = await chromium.launch({args:['--no-sandbox','--autoplay-policy=no-user-gesture-required','--disable-gpu']});
+const p = await (await b.newContext({viewport:{width:1280,height:720}})).newPage();
+await p.goto('file://'+path.join(ROOT,'index.html')+'?quality=high');
+await p.waitForFunction(()=>!!window.__MIRAGE,null,{timeout:20000});
+await p.click('#btn-run'); await p.waitForTimeout(1500);
+console.log('before', await p.evaluate(()=>document.querySelector('#debug')?.className));
+await p.keyboard.press('F3'); await p.waitForTimeout(500);
+console.log('after key', await p.evaluate(()=>document.querySelector('#debug')?.className));
+await p.evaluate(()=>document.querySelector('#debug').classList.add('on'));
+await p.waitForTimeout(600);
+await p.screenshot({path:'proof/video-build/frames/f3.png'});
+await b.close();
