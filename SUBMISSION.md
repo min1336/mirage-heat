@@ -41,7 +41,7 @@ game the entrant does not own. This entry uses none.
 | Project title | ≤ 80 characters | MIRAGE HEAT |
 | Short description | ≤ 280 characters | §2 "Short description" below (249 characters — verified) |
 | Long description | ≥ 100 words | §2 "Long description" below |
-| Tracks and technologies | list | Use of AI · Gameplay; TypeScript, Canvas 2D, Web Audio, Claude, Playwright, Vercel |
+| Side quests and technologies | list | **Side quests (the event has no tracks — it lists four side quests):** World design (procedural city, lane graph, weather), Game mechanics (missions, heat, drift scoring), Controls (bicycle handling, gamepad and touch), Characters (four-speaker persona engine). **Technologies:** Claude (Anthropic) coding agent, an image model and a music model in the build environment, TypeScript, Canvas 2D, Web Audio, Playwright + Chromium, Vercel. |
 | Video | MP4/WebM upload ≤ 300 MB (or a YouTube link) | `proof/demo/mirage-heat-submission.mp4` — 106.7 MB |
 | Slides | PDF ≤ 50 MB | `MIRAGE-HEAT-deck.pdf` — 6.3 MB |
 | Code | one public GitHub repo | https://github.com/min1336/mirage-heat |
