@@ -6,10 +6,11 @@ Built for the **Starfield Labs — Ultimate AI Game Hackathon** (theme: *inspire
 Playable in any modern browser, on desktop or phone, **fully offline, with no account and no API key**.
 
 - **Play:** https://starfield-ultimate-game.vercel.app
-- **Submission video (3:08, 1080p, with soundtrack):** `proof/demo/mirage-heat-submission.mp4`
-  (raw 1080p gameplay capture: `proof/demo/mirage-heat-1080.webm`)
+- **Submission video (3:08, 1920×1080, with soundtrack):** `proof/demo/mirage-heat-submission.mp4`
+  — 106 MB, so it is uploaded with the submission form rather than committed here. The scripts that
+  record and assemble it are in `tools/` (`record-demo-hd.mjs`, `make-video-slides.mjs`, `make-video.sh`).
 - **Submission deck:** `MIRAGE-HEAT-deck.pdf`
-- **Repo:** this folder (`contests/starfield-ultimate-game/`)
+- **Repo:** this repository — https://github.com/min1336/mirage-heat (public, MIT)
 - **Engine:** TypeScript + Canvas 2D + Web Audio. No game engine, no runtime dependencies, no asset files.
 
 ![MIRAGE HEAT cover](assets/cover.png)
